@@ -1,1 +1,2 @@
 Flint is an oil and gas petrophysical software tool.  In oil and gas geologic measurements are stored in LAS files.  These measurements are then used to determine depths of formations, rock mineralogy, and ideal locations for hydrocarbon extraction.  Flint provides a Petrophysicist with necessary tools to characterize mineralogy, saturation, permeability, pay flag and geomechanical properties using industry standard equations.
+
